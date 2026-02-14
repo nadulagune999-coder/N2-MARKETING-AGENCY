@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - N2 Marketing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="bg-slate-900 text-white overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav
+        class="fixed w-full z-50 transition-all duration-300 bg-slate-900/90 backdrop-blur-md shadow-lg py-4 px-6 lg:px-12 flex justify-between items-center">
+        <a href="index.html"
+            class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-pink-600 tracking-tighter hover:scale-105 transition-transform">
+            N2<span class="text-white">Marketing</span>
+        </a>
+        <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+            <a href="index.html" class="hover:text-purple-400 transition-colors">Home</a>
+            <a href="services.html" class="hover:text-purple-400 transition-colors">Services</a>
+            <a href="portfolio.html" class="hover:text-purple-400 transition-colors">Portfolio</a>
+            <a href="about.html" class="hover:text-purple-400 text-purple-400 transition-colors">About</a>
+            <a href="contact.html"
+                class="px-5 py-2 rounded-full border border-purple-500 hover:bg-purple-500 hover:text-white transition-all shadow-[0_0_15px_rgba(168,85,247,0.5)]">Contact</a>
+        </div>
+        <button id="menu-btn" class="md:hidden text-2xl text-white focus:outline-none"><i
+                class="fa-solid fa-bars"></i></button>
+    </nav>
+    <div id="mobile-menu"
+        class="hidden fixed inset-0 bg-slate-950/95 z-40 flex-col justify-center items-center space-y-8 text-2xl font-semibold">
+        <a href="index.html" class="hover:text-purple-400">Home</a>
+        <a href="services.html" class="hover:text-purple-400">Services</a>
+        <a href="portfolio.html" class="hover:text-purple-400">Portfolio</a>
+        <a href="about.html" class="text-purple-400">About</a>
+        <a href="contact.html" class="text-purple-400">Contact Us</a>
+    </div>
+
+    <!-- About Section -->
+    <section
+        class="min-h-screen pt-32 pb-20 px-6 container mx-auto flex flex-col items-center justify-center text-center">
+
+        <div class="max-w-4xl mx-auto space-y-8">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 fade-up">
+                Who We <span
+                    class="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-pink-500">Are</span>
+            </h1>
+
+            <p class="text-xl md:text-2xl text-slate-300 leading-relaxed fade-up delay-100">
+                N2 Marketing is a <span class="text-purple-400 font-semibold">Sri Lanka</span> based creative digital
+                agency delivering high-quality visual designs. We specialize in transforming ideas into captivating
+                digital realities.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mt-16 fade-up delay-200">
+                <div
+                    class="bg-slate-800 p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-shadow border border-slate-700">
+                    <div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa-solid fa-rocket text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Our Mission</h3>
+                    <p class="text-slate-400">To empower brands with visually stunning designs that communicate their
+                        unique story and drive engagement.</p>
+                </div>
+                <div
+                    class="bg-slate-800 p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-shadow border border-slate-700">
+                    <div class="w-16 h-16 bg-pink-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa-solid fa-eye text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Our Vision</h3>
+                    <p class="text-slate-400">To be the leading creative agency in Sri Lanka, known for innovation,
+                        quality, and exceptional client satisfaction.</p>
+                </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-20 fade-up delay-300">
+                <div>
+                    <div class="text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-indigo-500 counter"
+                        data-target="500">0</div>
+                    <div class="text-slate-500 uppercase tracking-widest mt-2 font-medium">Projects Done</div>
+                </div>
+                <div>
+                    <div class="text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-rose-500 counter"
+                        data-target="100">0</div>
+                    <div class="text-slate-500 uppercase tracking-widest mt-2 font-medium">Happy Clients</div>
+                </div>
+                <div>
+                    <div class="text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-500 counter"
+                        data-target="3">0</div>
+                    <div class="text-slate-500 uppercase tracking-widest mt-2 font-medium">Years Experience</div>
+                </div>
+            </div>
+
+            <div class="mt-20 fade-up delay-400">
+                <a href="contact.html"
+                    class="px-10 py-4 rounded-full bg-slate-100 text-slate-900 font-bold hover:bg-white hover:scale-105 transition-all shadow-[0_0_20px_rgba(255,255,255,0.3)]">
+                    Let's Work Together
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 border-t border-slate-800 py-8 text-center text-slate-400 text-sm">
+        &copy; 2026 N2 Marketing. Developed by Nadula Methsan.
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Custom Counter Animation for About Page
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200;
+
+        const animateCounters = () => {
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    const inc = target / speed;
+
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc);
+                        setTimeout(updateCount, 20);
+                    } else {
+                        counter.innerText = target + "+";
+                    }
+                };
+                updateCount();
+            });
+        }
+
+        // Trigger when in view
+        const aboutObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    aboutObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        if (counters.length > 0) {
+            aboutObserver.observe(counters[0]);
+        }
+    </script>
+</body>
+
+</html>
